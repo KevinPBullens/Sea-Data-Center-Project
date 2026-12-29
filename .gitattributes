@@ -1,0 +1,2 @@
+Schema linguist-language=SQL linguist-detectable=true
+SELECT[[:space:]]Queries linguist-language=SQL linguist-detectable=true
